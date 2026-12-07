@@ -2,7 +2,7 @@ account_name,publisher_id,app_id,app_name,package_name,platform
 MEDIA_TECH,pub-2958488332734345,ca-app-pub-2958488332734345~1088512660,Photomath,com.microblink.photomath,ANDROID
 MEDIA_TECH,pub-2958488332734345,ca-app-pub-2958488332734345~1170873130,Cloud Storage Backup Drive App,com.storage.cloudbackup.drive,ANDROID
 MEDIA_TECH,pub-2958488332734345,ca-app-pub-2958488332734345~1173532476,Voice Changer - Ai Voice Clone,com.mts.ai.voice.generator.voice.cloning,ANDROID
-MEDIA_TECH,pub-2958488332734345,ca-app-pub-2958488332734345~1194925803,GTA 6,unknown,ANDROID
+MEDIA_TECH,pub-2958488332734345,ca-app-pub-2958488332734345~1194925803,Cheat Codes GTA 6 & Guide VI,com.gta6.cheatcodes.guide.media,ANDROID
 MEDIA_TECH,pub-2958488332734345,ca-app-pub-2958488332734345~1389256524,Cricket Fast Live Scores,com.mts.live.score.update.live.cricket.matches.update,ANDROID
 MEDIA_TECH,pub-2958488332734345,ca-app-pub-2958488332734345~1446901666,Barcode Scan,unknown,ANDROID
 MEDIA_TECH,pub-2958488332734345,ca-app-pub-2958488332734345~1497512407,What app downloader,unknown,ANDROID
@@ -199,6 +199,7 @@ EAGLE APPS,pub-7686441346604913,ca-app-pub-7686441346604913~7618540785,Lion Hunt
 EAGLE APPS,pub-7686441346604913,ca-app-pub-7686441346604913~7699723186,Holy Quran,com.appstime.holy.quran.islamic.book,ANDROID
 EAGLE APPS,pub-7686441346604913,ca-app-pub-7686441346604913~7710259041,Edge Lighting: LED Borderlight,com.edgelighting.colors.borderlight.magicledlite,ANDROID
 EAGLE APPS,pub-7686441346604913,ca-app-pub-7686441346604913~7713767586,Don't use,unknown,ANDROID
+EAGLE APPS,pub-7686441346604913,ca-app-pub-7686441346604913~7762795048,Data Recovery Vibrant Soft,unknown,ANDROID
 EAGLE APPS,pub-7686441346604913,ca-app-pub-7686441346604913~7938334800,QR Code Generator & Creator *,6755142968,IOS
 EAGLE APPS,pub-7686441346604913,ca-app-pub-7686441346604913~7998361186,Commando Action 3d,unknown,ANDROID
 EAGLE APPS,pub-7686441346604913,ca-app-pub-7686441346604913~8135105989,Cricket Cup Schedule 2015,com.appstime.cricket.worldcup2015.schedule,ANDROID
@@ -216,7 +217,7 @@ EAGLE APPS,pub-7686441346604913,ca-app-pub-7686441346604913~8724802207,Photo Tra
 EAGLE APPS,pub-7686441346604913,ca-app-pub-7686441346604913~8754530388,Fly Bee game,com.appstime.fly.bee.free,ANDROID
 EAGLE APPS,pub-7686441346604913,ca-app-pub-7686441346604913~8926819187,Zombie Assault free,com.appstime.zombieroadkill.free,ANDROID
 EAGLE APPS,pub-7686441346604913,ca-app-pub-7686441346604913~8982175869,city sniper 2019,unknown,ANDROID
-EAGLE APPS,pub-7686441346604913,ca-app-pub-7686441346604913~8986592476,Game Controller: Remote Play,psremoteplay.game.controller.playstream,ANDROID
+EAGLE APPS,pub-7686441346604913,ca-app-pub-7686441346604913~8986592476,PS Remote Game Controller,psremoteplay.game.controller.playstream,ANDROID
 EAGLE APPS,pub-7686441346604913,ca-app-pub-7686441346604913~9023833033,Impossible Track City GTRacing Car Stunts 2019,unknown,ANDROID
 EAGLE APPS,pub-7686441346604913,ca-app-pub-7686441346604913~9062649587,City Strike 2015,com.appstime.enemy.cityStrike.shooting,ANDROID
 EAGLE APPS,pub-7686441346604913,ca-app-pub-7686441346604913~9072862891,Anti Virus New,unknown,ANDROID
@@ -283,6 +284,7 @@ EAGLE APPS,pub-7686441346604913,ca-app-pub-7686441346604913~9973383437,Sniper Wa
 8th Generation Apps,pub-3866251076647448,ca-app-pub-3866251076647448~4618375213,Real Crane Simulator,com.spg.real.crane.simulator,ANDROID
 8th Generation Apps,pub-3866251076647448,ca-app-pub-3866251076647448~4674664414,All Video Downloader - HD & 4K,com.videodownloader.savevideo.storysaver.privatedownloader.browser,ANDROID
 8th Generation Apps,pub-3866251076647448,ca-app-pub-3866251076647448~4681226412,Tour Crazy Roller Coaster,com.spg.tour.crazy.roller.coaster,ANDROID
+8th Generation Apps,pub-3866251076647448,ca-app-pub-3866251076647448~4748553237,Funcloud,unknown,ANDROID
 8th Generation Apps,pub-3866251076647448,ca-app-pub-3866251076647448~4793140813,Real Peshawari Coach Bus Drive,com.gcs.peshawari.coach.simlator,ANDROID
 8th Generation Apps,pub-3866251076647448,ca-app-pub-3866251076647448~4901980997,Smart IPTV Player & Online TV,com.iptv.player.media,ANDROID
 8th Generation Apps,pub-3866251076647448,ca-app-pub-3866251076647448~4947117309,mobile number,unknown,ANDROID
@@ -376,8 +378,9 @@ Apps Resort - Daily Tool Apps,pub-4019558876287623,ca-app-pub-4019558876287623~1
 Apps Resort - Daily Tool Apps,pub-4019558876287623,ca-app-pub-4019558876287623~1584117399,Volume Booster - Sound Booster,com.app.resort.volume.booster.sound.enhancer.app,ANDROID
 Apps Resort - Daily Tool Apps,pub-4019558876287623,ca-app-pub-4019558876287623~1779351952,AI Short Dramas Reels & Series,com.shortdrama.stories.reeldrama,ANDROID
 Apps Resort - Daily Tool Apps,pub-4019558876287623,ca-app-pub-4019558876287623~1847476669,Recover Deleted Messages: RDM,message.recovery.restore.deleted.messages.recoverdeletedmessages,ANDROID
-Apps Resort - Daily Tool Apps,pub-4019558876287623,ca-app-pub-4019558876287623~2115003347,DeepSearch AI - People Finder,ai.deepsearch.aiassistant.findpeople,ANDROID
+Apps Resort - Daily Tool Apps,pub-4019558876287623,ca-app-pub-4019558876287623~2115003347,PeopleSearch AI People Finder,ai.deepsearch.aiassistant.findpeople,ANDROID
 Apps Resort - Daily Tool Apps,pub-4019558876287623,ca-app-pub-4019558876287623~2137364169,Surah Yasin | Surah Yaseen,com.surah.yaseen.pro,ANDROID
+Apps Resort - Daily Tool Apps,pub-4019558876287623,ca-app-pub-4019558876287623~2343550049,IPTV - NEW VIDPAL,unknown,ANDROID
 Apps Resort - Daily Tool Apps,pub-4019558876287623,ca-app-pub-4019558876287623~2391231130,Music Audio Editor & Equalizer,com.app.resort.audio.cutter.music.editor,ANDROID
 Apps Resort - Daily Tool Apps,pub-4019558876287623,ca-app-pub-4019558876287623~2483704018,Notes,unknown,ANDROID
 Apps Resort - Daily Tool Apps,pub-4019558876287623,ca-app-pub-4019558876287623~2591825581,Sahih Al Bukhari Hadith Urdu,com.sahih.bukhari.urdu,ANDROID
@@ -429,8 +432,9 @@ Apps Resort - Daily Tool Apps,pub-4019558876287623,ca-app-pub-4019558876287623~8
 Apps Resort - Daily Tool Apps,pub-4019558876287623,ca-app-pub-4019558876287623~8581362285,Tafsir Ibn Kathir (English),com.tafseer.ibnekathir.english,ANDROID
 Apps Resort - Daily Tool Apps,pub-4019558876287623,ca-app-pub-4019558876287623~8679494112,Al Quran app,read.alquran.app,ANDROID
 Apps Resort - Daily Tool Apps,pub-4019558876287623,ca-app-pub-4019558876287623~8897181460,HD Video Downloader & Player,com.videohub.videodownloader.player,ANDROID
+Apps Resort - Daily Tool Apps,pub-4019558876287623,ca-app-pub-4019558876287623~9332007528,Software Update – Phone Update,unknown,ANDROID
 Apps Resort - Daily Tool Apps,pub-4019558876287623,ca-app-pub-4019558876287623~9393259301,Voice Encoder,unknown,ANDROID
-Apps Resort - Daily Tool Apps,pub-4019558876287623,ca-app-pub-4019558876287623~9424652078,Software Update: App Update,unknown,ANDROID
+Apps Resort - Daily Tool Apps,pub-4019558876287623,ca-app-pub-4019558876287623~9424652078,Software Update – Phone Update,com.softwareupdates.appupdates,ANDROID
 Apps Resort - Daily Tool Apps,pub-4019558876287623,ca-app-pub-4019558876287623~9467734324,word connect,unknown,ANDROID
 Apps Resort - Daily Tool Apps,pub-4019558876287623,ca-app-pub-4019558876287623~9490676232,Ai Friend,unknown,ANDROID
 Apps Resort - Daily Tool Apps,pub-4019558876287623,ca-app-pub-4019558876287623~9595061059,Sahih Muslim Hadith Indonesia,com.sahihmuslim.indo,ANDROID
@@ -502,6 +506,7 @@ Hi_Shot_Inc,pub-2452448243939955,ca-app-pub-2452448243939955~4317022791,Ghost Ri
 Hi_Shot_Inc,pub-2452448243939955,ca-app-pub-2452448243939955~4346858228,Hadees Post Maker,unknown,ANDROID
 Hi_Shot_Inc,pub-2452448243939955,ca-app-pub-2452448243939955~4375286223,Eid Card Maker- UF,unknown,ANDROID
 Hi_Shot_Inc,pub-2452448243939955,ca-app-pub-2452448243939955~4381975023,Skateboard skating Crazy Girl simulator 3D 2017,com.crazy.traffic.skating,ANDROID
+Hi_Shot_Inc,pub-2452448243939955,ca-app-pub-2452448243939955~4393986553,Storage Optimizer iFunsol,unknown,ANDROID
 Hi_Shot_Inc,pub-2452448243939955,ca-app-pub-2452448243939955~4465313915,q r code ios,unknown,IOS
 Hi_Shot_Inc,pub-2452448243939955,ca-app-pub-2452448243939955~4470604625,Surah Rehman,unknown,ANDROID
 Hi_Shot_Inc,pub-2452448243939955,ca-app-pub-2452448243939955~4491397024,US Commando Assault Battle Adventure Shooting Game,com.us.commando.assault.battle,ANDROID
@@ -528,7 +533,7 @@ Hi_Shot_Inc,pub-2452448243939955,ca-app-pub-2452448243939955~5275426628,Ninja's 
 Hi_Shot_Inc,pub-2452448243939955,ca-app-pub-2452448243939955~5319813858,deleted,unknown,IOS
 Hi_Shot_Inc,pub-2452448243939955,ca-app-pub-2452448243939955~5378396229,Modern Dogfighter Simulator - ios,unknown,IOS
 Hi_Shot_Inc,pub-2452448243939955,ca-app-pub-2452448243939955~5481218898,test,unknown,IOS
-Hi_Shot_Inc,pub-2452448243939955,ca-app-pub-2452448243939955~5577213040,Languages Translator,com.translate.language.translator.voice.translation.translateapp,ANDROID
+Hi_Shot_Inc,pub-2452448243939955,ca-app-pub-2452448243939955~5577213040,"All Translate: Photo, DOC,PDF",com.translate.language.translator.voice.translation.translateapp,ANDROID
 Hi_Shot_Inc,pub-2452448243939955,ca-app-pub-2452448243939955~5624236505,Language Translator: Translate,com.translate.all.language.multitranslation.dictionary.voice.phototranslator.cameratranslator.translator,ANDROID
 Hi_Shot_Inc,pub-2452448243939955,ca-app-pub-2452448243939955~5836994428,X-Ray Zip Screen Lock App,com.xray.zip.screen.lock.app.lock.fingerprint.pattern.wallpapers.themes,ANDROID
 Hi_Shot_Inc,pub-2452448243939955,ca-app-pub-2452448243939955~5856839552,Dual Camera android Softlens,unknown,ANDROID
@@ -555,6 +560,7 @@ Hi_Shot_Inc,pub-2452448243939955,ca-app-pub-2452448243939955~6472332591,All Lang
 Hi_Shot_Inc,pub-2452448243939955,ca-app-pub-2452448243939955~6514385828,Groom Dress Photo Editor 2017 : Face Changer,com.groom.dress.photo.editor,ANDROID
 Hi_Shot_Inc,pub-2452448243939955,ca-app-pub-2452448243939955~6515158622,Tricky Adventurous Super  Fantasy Puzzle 2017,com.where.my.flag,ANDROID
 Hi_Shot_Inc,pub-2452448243939955,ca-app-pub-2452448243939955~6692811423,Sniper Shooter Survival War,unknown,IOS
+Hi_Shot_Inc,pub-2452448243939955,ca-app-pub-2452448243939955~6706831268,Reverse Video maker Ifunsol,unknown,ANDROID
 Hi_Shot_Inc,pub-2452448243939955,ca-app-pub-2452448243939955~6744413827,Crazy Traffic Skating Girl - UF,unknown,ANDROID
 Hi_Shot_Inc,pub-2452448243939955,ca-app-pub-2452448243939955~6792314499,Live Earth Map-Street View Map,com.live.earth.maps.liveearth.livelocations.mylocation.streetview.maps2019,ANDROID
 Hi_Shot_Inc,pub-2452448243939955,ca-app-pub-2452448243939955~6815894228,Modern Dogfighter Simulator,unknown,ANDROID
@@ -701,7 +707,7 @@ App X Tech,pub-7080621613847710,ca-app-pub-7080621613847710~1530144416,Impossibl
 App X Tech,pub-7080621613847710,ca-app-pub-7080621613847710~1569755011,Bike parking Training School Game,unknown,ANDROID
 App X Tech,pub-7080621613847710,ca-app-pub-7080621613847710~1616181187,File Manager - File Organizer,filemanager.fileexplorer.files.explorer,ANDROID
 App X Tech,pub-7080621613847710,ca-app-pub-7080621613847710~1840647904,Monster Race Endless Run Off Road Show,unknown,ANDROID
-App X Tech,pub-7080621613847710,ca-app-pub-7080621613847710~1843333463,VPN - Fast VPN Proxy Master,com.appx.free.fast.secure.vpn.super.unblock.proxy,ANDROID
+App X Tech,pub-7080621613847710,ca-app-pub-7080621613847710~1843333463,Flint VPN: Secure VPN Proxy,com.appx.free.fast.secure.vpn.super.unblock.proxy,ANDROID
 App X Tech,pub-7080621613847710,ca-app-pub-7080621613847710~1887807418,Real Soccer - Ultimate Football World Match League,unknown,ANDROID
 App X Tech,pub-7080621613847710,ca-app-pub-7080621613847710~1971276921,Status Saver:Status Video Save,com.statusdownloader.videodownloader.whatsappsaver.saveit.savestatus,ANDROID
 App X Tech,pub-7080621613847710,ca-app-pub-7080621613847710~2004433498,Islam 355 Qibla Direction App,unknown,ANDROID
@@ -744,7 +750,7 @@ App X Tech,pub-7080621613847710,ca-app-pub-7080621613847710~5168194015,Software 
 App X Tech,pub-7080621613847710,ca-app-pub-7080621613847710~5183607484,Offroads Tuk Tuk Rickshaw Drift,unknown,IOS
 App X Tech,pub-7080621613847710,ca-app-pub-7080621613847710~5223970081,Fighter Plane Gunship City Destroy Attack 3D Sim,unknown,ANDROID
 App X Tech,pub-7080621613847710,ca-app-pub-7080621613847710~5230003265,Qibla Direction : Islam 355,com.qibladirectioncompass.islamicapp.quranapp.namaztimings,ANDROID
-App X Tech,pub-7080621613847710,ca-app-pub-7080621613847710~5277501119,Software Updater: Update Apps,software.update.updatesofware,ANDROID
+App X Tech,pub-7080621613847710,ca-app-pub-7080621613847710~5277501119,Software Updater: App Updates,software.update.updatesofware,ANDROID
 App X Tech,pub-7080621613847710,ca-app-pub-7080621613847710~5310279777,Airplane Flight Pilot Simulator: 3D Flying Game,unknown,ANDROID
 App X Tech,pub-7080621613847710,ca-app-pub-7080621613847710~5330971461,Photo Recovery - File Recovery,photo.recovery.datarecovery,ANDROID
 App X Tech,pub-7080621613847710,ca-app-pub-7080621613847710~5364841744,Offroad Tractor Pull Car Sim - Chained Tractor 3D,unknown,ANDROID
@@ -771,7 +777,7 @@ App X Tech,pub-7080621613847710,ca-app-pub-7080621613847710~7353512802,"Apps Loc
 App X Tech,pub-7080621613847710,ca-app-pub-7080621613847710~7395240446,App Lock - Hide Apps,com.galleryvault.photovault.videohider.vaultwithlock.gallery.vault,ANDROID
 App X Tech,pub-7080621613847710,ca-app-pub-7080621613847710~7463846647,Stylish Watch: Clock Wallpaper,clock.live.wallpaper,ANDROID
 App X Tech,pub-7080621613847710,ca-app-pub-7080621613847710~7609142537,banner,unknown,ANDROID
-App X Tech,pub-7080621613847710,ca-app-pub-7080621613847710~7667701639,TV remote control for Roku TV,ruko.tv.remote,ANDROID
+App X Tech,pub-7080621613847710,ca-app-pub-7080621613847710~7667701639,Rokye: Smart TV Remote Control,ruko.tv.remote,ANDROID
 App X Tech,pub-7080621613847710,ca-app-pub-7080621613847710~7711463860,Sniper Shooting,unknown,ANDROID
 App X Tech,pub-7080621613847710,ca-app-pub-7080621613847710~7771299227,Marine Traffic Live :  Ship Positions Tracker 2019,com.maarrinetrafficmap.marrine.searoute.marrinenavigation,ANDROID
 App X Tech,pub-7080621613847710,ca-app-pub-7080621613847710~7905234087,"Drive Roller Coaster – Ride, Thrill & Adventure 3D",unknown,ANDROID
@@ -874,6 +880,7 @@ Maritime Simulation Games,pub-4868878983551188,ca-app-pub-4868878983551188~57285
 Maritime Simulation Games,pub-4868878983551188,ca-app-pub-4868878983551188~5760200898,Agent Shooter Gun Sniper Games,com.mt.agent.hunt.game.shooter,ANDROID
 Maritime Simulation Games,pub-4868878983551188,ca-app-pub-4868878983551188~5868103555,Snow Hill Climbing,com.ajwa.snowhillclimbing,ANDROID
 Maritime Simulation Games,pub-4868878983551188,ca-app-pub-4868878983551188~5897594392,Smart Printer: Mobile Print,com.smartprint.printerapp.mobileprinter,ANDROID
+Maritime Simulation Games,pub-4868878983551188,ca-app-pub-4868878983551188~5913283486,Sheru Bhai Simulator Game,unknown,ANDROID
 Maritime Simulation Games,pub-4868878983551188,ca-app-pub-4868878983551188~5954683960,Kung Fu Karate Fighting Game,com.mt.offline.fighting.games,ANDROID
 Maritime Simulation Games,pub-4868878983551188,ca-app-pub-4868878983551188~6017993954,2244 Merge Number Game,unknown,ANDROID
 Maritime Simulation Games,pub-4868878983551188,ca-app-pub-4868878983551188~6159799336,AI Face Swap & Photo Generator,com.ai.faceswap.funai.aifaceapp,ANDROID
@@ -1020,7 +1027,7 @@ Gaming Stars,pub-3822444073990093,ca-app-pub-3822444073990093~2788258517,Police 
 Gaming Stars,pub-3822444073990093,ca-app-pub-3822444073990093~2861108579,VidFetch : 4K Video Downloader,unknown,ANDROID
 Gaming Stars,pub-3822444073990093,ca-app-pub-3822444073990093~2879328967,Tuk Tuk Rickshaw Pick & Drop Service,1115130255,IOS
 Gaming Stars,pub-3822444073990093,ca-app-pub-3822444073990093~2892133864,Traffic Jam - Car Escape Games,com.gstar.car.parking.jam.offline.game,ANDROID
-Gaming Stars,pub-3822444073990093,ca-app-pub-3822444073990093~2919444748,Yarn Puzzle Christmas Game,unknown,ANDROID
+Gaming Stars,pub-3822444073990093,ca-app-pub-3822444073990093~2919444748,Yarn Puzzle Christmas Game,com.gs.christmas.yarn.pazzle.game,ANDROID
 Gaming Stars,pub-3822444073990093,ca-app-pub-3822444073990093~2977641726,Lost Wars Survival,unknown,ANDROID
 Gaming Stars,pub-3822444073990093,ca-app-pub-3822444073990093~3027748568,Real Traffic Drift Parking,1128705555,IOS
 Gaming Stars,pub-3822444073990093,ca-app-pub-3822444073990093~3061319764,Airplane Simulator Plane Games,com.gamesorbit.airplane.flight.simulator,ANDROID
@@ -1042,7 +1049,7 @@ Gaming Stars,pub-3822444073990093,ca-app-pub-3822444073990093~3402078961,Bus Sim
 Gaming Stars,pub-3822444073990093,ca-app-pub-3822444073990093~3507682568,Sahara Desert Truck Driver,1137502245,IOS
 Gaming Stars,pub-3822444073990093,ca-app-pub-3822444073990093~3529094770,Arrow Escape Arrow Out Game,com.arrow.escape.arrow.out.game.gs,ANDROID
 Gaming Stars,pub-3822444073990093,ca-app-pub-3822444073990093~3569350569,8 Ball Pool,unknown,IOS
-Gaming Stars,pub-3822444073990093,ca-app-pub-3822444073990093~3594552963,DOP Christmas Game,unknown,ANDROID
+Gaming Stars,pub-3822444073990093,ca-app-pub-3822444073990093~3594552963,DOP Christmas Draw Game,com.gs.dop.draw.one.part.christmas,ANDROID
 Gaming Stars,pub-3822444073990093,ca-app-pub-3822444073990093~3628543920,4 by 4 Mountain Stunt Jeep 2020,unknown,ANDROID
 Gaming Stars,pub-3822444073990093,ca-app-pub-3822444073990093~3660558305,Drive Beyond Horizon iOS,unknown,IOS
 Gaming Stars,pub-3822444073990093,ca-app-pub-3822444073990093~3664289762,Army Simulator Truck games 3D,com.gamesorbit.army.truck.driver,ANDROID
@@ -1069,6 +1076,7 @@ Gaming Stars,pub-3822444073990093,ca-app-pub-3822444073990093~4181801764,Traffic
 Gaming Stars,pub-3822444073990093,ca-app-pub-3822444073990093~4206348967,Adventure Duck Hunting Safari Season,1111181356,IOS
 Gaming Stars,pub-3822444073990093,ca-app-pub-3822444073990093~4212989016,Real Ludo 3D,com.ludofun3d.neoludo.rollingdice,ANDROID
 Gaming Stars,pub-3822444073990093,ca-app-pub-3822444073990093~4219017361,On the Race : Traffic Rush,unknown,IOS
+Gaming Stars,pub-3822444073990093,ca-app-pub-3822444073990093~4256447264,Christmas Cleaning ASMR Game,unknown,ANDROID
 Gaming Stars,pub-3822444073990093,ca-app-pub-3822444073990093~4270505736,Car Stunt Games Car Games 3d,com.gs.car.stunt.game.carstunts,ANDROID
 Gaming Stars,pub-3822444073990093,ca-app-pub-3822444073990093~4310629344,City Coach Bus Simulator,unknown,IOS
 Gaming Stars,pub-3822444073990093,ca-app-pub-3822444073990093~4314082569,Pak Cargo Truck Driver Duty JK Free,1118893131,IOS
@@ -1105,6 +1113,7 @@ Gaming Stars,pub-3822444073990093,ca-app-pub-3822444073990093~5315791810,Footbal
 Gaming Stars,pub-3822444073990093,ca-app-pub-3822444073990093~5367123362,Off Road Truck Cargo Simulator,com.gamesorbit.offroad.truck.cargo.simulator,ANDROID
 Gaming Stars,pub-3822444073990093,ca-app-pub-3822444073990093~5390628962,Bike Attack Deadly Race,1130201657,IOS
 Gaming Stars,pub-3822444073990093,ca-app-pub-3822444073990093~5400820562,Gang War Mafia Police Revenge,unknown,IOS
+Gaming Stars,pub-3822444073990093,ca-app-pub-3822444073990093~5414891359,Sheru Bhai IOS,unknown,IOS
 Gaming Stars,pub-3822444073990093,ca-app-pub-3822444073990093~5437045883,Naughty Boy House Escape Game,com.naughty.boy.house.escape.gs,ANDROID
 Gaming Stars,pub-3822444073990093,ca-app-pub-3822444073990093~5450130353,Offline Bicycle Games 2023,com.gstar.bmx.cycle.stunt.impossibletracks.game,ANDROID
 Gaming Stars,pub-3822444073990093,ca-app-pub-3822444073990093~5458086966,Ultimate Metro Bus 2017,unknown,IOS
